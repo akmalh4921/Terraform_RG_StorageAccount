@@ -1,0 +1,2 @@
+# Terraform_RG_StorageAccount
+Creating RG_StorageAccountu sing Variable
